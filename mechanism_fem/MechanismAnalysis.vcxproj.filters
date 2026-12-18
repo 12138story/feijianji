@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="01 主程序与参数">
+      <UniqueIdentifier>{354A7355-988D-59D2-B4EB-404839EBF866}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01 主程序与参数\源文件">
+      <UniqueIdentifier>{B7A7C11E-A126-54F6-912C-B91085CFC65D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02 输入与输出">
+      <UniqueIdentifier>{764EB96C-AFD7-553E-8B0B-17A9869C029D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02 输入与输出\头文件">
+      <UniqueIdentifier>{E0F7EEE8-710D-58C4-959F-06B6A0D8AC25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02 输入与输出\源文件">
+      <UniqueIdentifier>{0A11306C-3CB7-5406-A70F-A8CF2F6C0DC4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03 模型与单元">
+      <UniqueIdentifier>{9FBB9889-88BD-5EE4-B697-D0263E759B65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03 模型与单元\头文件">
+      <UniqueIdentifier>{20F73B06-824B-5B82-AE79-E293DF250B1C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03 模型与单元\源文件">
+      <UniqueIdentifier>{AFDA4F3D-9D78-5CEE-A1E1-86700BA42932}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04 约束与装配">
+      <UniqueIdentifier>{0A23DF10-AE3F-5144-8DC6-FC4A414BD035}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04 约束与装配\头文件">
+      <UniqueIdentifier>{A380B99F-FCA7-5605-8ACF-C6EED94D48C7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04 约束与装配\源文件">
+      <UniqueIdentifier>{8B845CC6-8508-5BA9-A46F-B7888361E205}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05 分析与反力">
+      <UniqueIdentifier>{39953917-714B-5621-A33B-0241CFE6A4E8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05 分析与反力\头文件">
+      <UniqueIdentifier>{B936B936-F4B6-5DEF-A17D-145D0EFB8719}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05 分析与反力\源文件">
+      <UniqueIdentifier>{12CD8DE5-6481-51D7-94A8-797B1D116B06}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06 求解器接口">
+      <UniqueIdentifier>{07B2A452-8E8F-5607-B3ED-1E77AF3E0596}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06 求解器接口\头文件">
+      <UniqueIdentifier>{59FEBEFC-8151-54D4-AE4B-D1ECE2DC34CB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06 求解器接口\源文件">
+      <UniqueIdentifier>{8A23AFD0-79D5-5884-BB32-35F20C949D8B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Model.cpp">
+      <Filter>03 模型与单元\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelIO.cpp">
+      <Filter>02 输入与输出\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Elements.cpp">
+      <Filter>03 模型与单元\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Constraints.cpp">
+      <Filter>04 约束与装配\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Assembly.cpp">
+      <Filter>04 约束与装配\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RigidBodyLoads.cpp">
+      <Filter>04 约束与装配\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="LegacyBackend.cpp">
+      <Filter>06 求解器接口\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Reactions.cpp">
+      <Filter>05 分析与反力\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Analysis.cpp">
+      <Filter>05 分析与反力\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="tests.cpp">
+      <Filter>01 主程序与参数\源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Analysis.h">
+      <Filter>05 分析与反力\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Assembly.h">
+      <Filter>04 约束与装配\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Constraints.h">
+      <Filter>04 约束与装配\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Elements.h">
+      <Filter>03 模型与单元\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="LegacyBackend.h">
+      <Filter>06 求解器接口\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Model.h">
+      <Filter>03 模型与单元\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelIO.h">
+      <Filter>02 输入与输出\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Reactions.h">
+      <Filter>05 分析与反力\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RigidBodyLoads.h">
+      <Filter>04 约束与装配\头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    </ItemGroup>
+  <ItemGroup>
+    </ItemGroup>
+  <ItemGroup>
+    </ItemGroup>
+  <ItemGroup>
+    </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ClCompile Include="RvFullSolverAdapter.cpp">
+      <Filter>06 求解器接口\源文件</Filter>
+    </ClCompile>
+    <ClInclude Include="RvFullSolverAdapter.h">
+      <Filter>06 求解器接口\头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="RvNativeBeam.cpp">
+      <Filter>06 求解器接口\源文件</Filter>
+    </ClCompile>
+    <ClInclude Include="RvNativeBeam.h">
+      <Filter>06 求解器接口\头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

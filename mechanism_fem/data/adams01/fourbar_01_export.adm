@@ -1,0 +1,178 @@
+Adams View model name: fourbar
+!
+!-------------------------------- SYSTEM UNITS ---------------------------------
+!
+UNITS/
+, FORCE = NEWTON
+, MASS = KILOGRAM
+, LENGTH = MILLIMETER
+, TIME = SECOND
+!
+!----------------------------------- PARTS -------------------------------------
+!
+!----------------------------------- Ground ------------------------------------
+!
+!                            adams_view_name='ground'
+PART/1
+, GROUND
+!
+!                           adams_view_name='MARKER_8'
+MARKER/8
+, PART = 1
+!
+!                          adams_view_name='MARKER_14'
+MARKER/14
+, PART = 1
+, QP = 140, 0, 0
+!
+!------------------------------------ Part -------------------------------------
+!
+!                            adams_view_name='PART_2'
+PART/2
+, MASS = 0.022515802
+, CM = 15
+, IP = 6.462994495, 6.328855698, 0.2279546381
+!
+!                           adams_view_name='MARKER_1'
+MARKER/1
+, PART = 2
+!
+!                           adams_view_name='MARKER_2'
+MARKER/2
+, PART = 2
+, QP = 50, 0, 0
+!
+!                           adams_view_name='MARKER_7'
+MARKER/7
+, PART = 2
+!
+!                           adams_view_name='MARKER_9'
+MARKER/9
+, PART = 2
+, QP = 50, 0, 0
+!
+!                              adams_view_name='cm'
+MARKER/15
+, PART = 2
+, QP = 25, 0, 0
+, REULER = 270D, 90D, 90D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                            adams_view_name='PART_3'
+PART/3
+, MASS = 0.0498185115
+, CM = 16
+, IP = 68.1999668, 67.89518607, 0.5123578613
+!
+!                           adams_view_name='MARKER_3'
+MARKER/3
+, PART = 3
+, QP = 50, 0, 0
+, REULER = 41.81118043D, 0D, 0D
+!
+!                           adams_view_name='MARKER_4'
+MARKER/4
+, PART = 3
+, QP = 139.44, 80, 0
+, REULER = 41.81118043D, 0D, 0D
+!
+!                          adams_view_name='MARKER_10'
+MARKER/10
+, PART = 3
+, QP = 50, 0, 0
+!
+!                          adams_view_name='MARKER_11'
+MARKER/11
+, PART = 3
+, QP = 139.44, 80, 0
+!
+!                              adams_view_name='cm'
+MARKER/16
+, PART = 3
+, QP = 94.72, 40, 0
+, REULER = 311.8111804D, 90.00000002D, 90.00000017D
+!
+!------------------------------------ Part -------------------------------------
+!
+!                            adams_view_name='PART_4'
+PART/4
+, MASS = 0.0342180665
+, CM = 17
+, IP = 22.26931957, 22.06204162, 0.3498532266
+!
+!                           adams_view_name='MARKER_5'
+MARKER/5
+, PART = 4
+, QP = 140, 0, 0
+, REULER = 90.40106391D, 180D, 0D
+!
+!                           adams_view_name='MARKER_6'
+MARKER/6
+, PART = 4
+, QP = 139.44, 80, 0
+, REULER = 90.40106391D, 180D, 0D
+!
+!                          adams_view_name='MARKER_12'
+MARKER/12
+, PART = 4
+, QP = 139.44, 80, 0
+!
+!                          adams_view_name='MARKER_13'
+MARKER/13
+, PART = 4
+, QP = 140, 0, 0
+!
+!                              adams_view_name='cm'
+MARKER/17
+, PART = 4
+, QP = 139.72, 40, 0
+, REULER = 180.4010639D, 90.00000001D, 89.99999997D
+!
+!-------------------------------- CONSTRAINTS ----------------------------------
+!
+!                           adams_view_name='JOINT_1'
+JOINT/1
+, REVOLUTE
+, I = 7
+, J = 8
+!
+!                           adams_view_name='JOINT_2'
+JOINT/2
+, REVOLUTE
+, I = 9
+, J = 10
+!
+!                           adams_view_name='JOINT_3'
+JOINT/3
+, REVOLUTE
+, I = 11
+, J = 12
+!
+!                           adams_view_name='JOINT_4'
+JOINT/4
+, REVOLUTE
+, I = 13
+, J = 14
+!
+!                           adams_view_name='MOTION_1'
+MOTION/1
+, ROTATIONAL
+, JOINT = 1
+, FUNCTION = 60.0d * time
+!
+!------------------------- GRAVITATIONAL ACCELERATION --------------------------
+!
+ACCGRAV/
+, JGRAV = -9806.65
+!
+!----------------------------- ANALYSIS SETTINGS -------------------------------
+!
+OUTPUT/
+, REQSAVE
+, GRSAVE
+!
+RESULTS/
+, XRF
+!
+END

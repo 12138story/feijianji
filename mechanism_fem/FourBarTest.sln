@@ -1,0 +1,26 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.36631.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FourBarTest", "FourBarTest.vcxproj", "{8585B873-8035-4971-9A42-B668E70FD948}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RVSolverCore", "RVSolverCore.vcxproj", "{E2148E3C-12E8-4510-8877-7CF647485B50}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Adams参数输入", "AdamsParameters\AdamsParameters.vcxproj", "{046167FC-5809-4858-B9C1-868197411016}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8585B873-8035-4971-9A42-B668E70FD948}.Release|x64.ActiveCfg = Release|x64
+		{8585B873-8035-4971-9A42-B668E70FD948}.Release|x64.Build.0 = Release|x64
+		{E2148E3C-12E8-4510-8877-7CF647485B50}.Release|x64.ActiveCfg = Release|x64
+		{E2148E3C-12E8-4510-8877-7CF647485B50}.Release|x64.Build.0 = Release|x64
+		{046167FC-5809-4858-B9C1-868197411016}.Release|x64.ActiveCfg = Release|x64
+		{046167FC-5809-4858-B9C1-868197411016}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="Current">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{E2148E3C-12E8-4510-8877-7CF647485B50}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>RVSolverCore</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(MSBuildThisFileDirectory)build\Release\</OutDir>
+    <IntDir>$(MSBuildThisFileDirectory)build\rv_core_obj\</IntDir>
+    <TargetName>RVSolverCore</TargetName>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerWorkingDirectory>$(MSBuildThisFileDirectory)</LocalDebuggerWorkingDirectory>
+    <LocalDebuggerEnvironment>PATH=C:\Program Files (x86)\Intel\oneAPI\2026.1\bin;C:\Program Files (x86)\Intel\oneAPI\mkl\latest\bin;%PATH%</LocalDebuggerEnvironment>
+    <LocalDebuggerMergeEnvironment>true</LocalDebuggerMergeEnvironment>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/source-charset:.936 /execution-charset:utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(MSBuildThisFileDirectory);$(MSBuildThisFileDirectory)legacy_solver_snapshot;C:\Program Files (x86)\Intel\oneAPI\mkl\latest\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Intel\oneAPI\mkl\latest\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>mkl_rt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="legacy_solver_snapshot\CBoundaryCondition.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CBoundaryCondition.h" />
+    <ClCompile Include="legacy_solver_snapshot\CDenseMatrix.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CDenseMatrix.h" />
+    <ClCompile Include="legacy_solver_snapshot\CElem.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CElem.h" />
+    <ClCompile Include="legacy_solver_snapshot\CElemType.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CElemType.h" />
+    <ClCompile Include="legacy_solver_snapshot\CFEMPreprocessor.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CFEMPreprocessor.h" />
+    <ClCompile Include="legacy_solver_snapshot\CFEMSolver.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CFEMSolver.h" />
+    <ClCompile Include="legacy_solver_snapshot\CInnerElemTypeList.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CInnerElemTypeList.h" />
+    <ClCompile Include="legacy_solver_snapshot\CMaterials.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CMaterials.h" />
+    <ClCompile Include="legacy_solver_snapshot\CMeshElem.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CMeshElem.h" />
+    <ClCompile Include="legacy_solver_snapshot\CNode.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CNode.h" />
+    <ClInclude Include="legacy_solver_snapshot\CommonDefine.h" />
+    <ClCompile Include="legacy_solver_snapshot\CRealConstant.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CRealConstant.h" />
+    <ClCompile Include="legacy_solver_snapshot\CSparseMatrix.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CSparseMatrix.h" />
+    <ClCompile Include="legacy_solver_snapshot\CSparseMatrixCSR.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CSparseMatrixCSR.h" />
+    <ClCompile Include="legacy_solver_snapshot\CSparseMatrixDiscreteCSR.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CSparseMatrixDiscreteCSR.h" />
+    <ClCompile Include="legacy_solver_snapshot\CSparseMatrixMKL.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CSparseMatrixMKL.h" />
+    <ClCompile Include="legacy_solver_snapshot\CTanVector.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\CTanVector.h" />
+    <ClCompile Include="legacy_solver_snapshot\NSTanBasicObjOpt.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\NSTanBasicObjOpt.h" />
+    <ClCompile Include="legacy_solver_snapshot\NSTanInnerElemList.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\NSTanInnerElemList.h" />
+    <ClCompile Include="legacy_solver_snapshot\NSTanIOStream.cpp" />
+    <ClInclude Include="legacy_solver_snapshot\NSTanIOStream.h" />
+    <None Include="legacy_solver_snapshot\Source - 副本.cpp">
+      </None>
+    <None Include="legacy_solver_snapshot\Source.cpp">
+      </None>
+    <None Include="legacy_solver_snapshot\废码cpp.cpp">
+      </None>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

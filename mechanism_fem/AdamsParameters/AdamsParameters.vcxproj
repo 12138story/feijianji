@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{046167FC-5809-4858-B9C1-868197411016}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword><RootNamespace>AdamsParameters</RootNamespace><ProjectName>Adams参数输入</ProjectName>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration"><ConfigurationType>StaticLibrary</ConfigurationType><PlatformToolset>v143</PlatformToolset><UseDebugLibraries>false</UseDebugLibraries></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <TargetName>AdamsParameters</TargetName>
+    <OutDir>$(MSBuildThisFileDirectory)..\build\Release\</OutDir>
+    <IntDir>$(MSBuildThisFileDirectory)..\build\adams_parameters_obj\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup><ClCompile><LanguageStandard>stdcpp17</LanguageStandard><AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions><WarningLevel>Level4</WarningLevel></ClCompile></ItemDefinitionGroup>
+  <ItemGroup><ClCompile Include="ModelParameters.cpp" /><ClCompile Include="SimulationSettings.cpp" /></ItemGroup>
+  <ItemGroup><ClInclude Include="AdamsModel.h" /><None Include="README.md" /></ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ItemGroup>
+    <None Include="..\cases\fourbar.case" />
+    <None Include="..\cases\fourbar_loaded.case" />
+    <None Include="..\cases\sixbar.case" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\cases\fourbar_01.case" />
+    <None Include="..\cases\fourbar_02.case" />
+  </ItemGroup>
+</Project>

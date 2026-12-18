@@ -1,0 +1,16 @@
+[
+  {
+    "case": "D:\\Workspace\\fourbar_model\\mechanism_fem\\cases\\fourbar_01.case",
+    "source": "C:\\Users\\Administrator\\Desktop\\飞剪理论资料以及数据\\数据结果\\计算结果\\Adams结果\\fourbar_01\\fourbar_01.bin",
+    "sha256": "CC31D2DFB6CA91094927C22362ADF952FAC9A3F2BF9343220FC41BA1ADB1BCE3",
+    "adm": "D:\\Workspace\\fourbar_model\\mechanism_fem\\data\\adams01\\fourbar_01_export.adm",
+    "samples": 121
+  },
+  {
+    "case": "D:\\Workspace\\fourbar_model\\mechanism_fem\\cases\\fourbar_02.case",
+    "source": "C:\\Users\\Administrator\\Desktop\\飞剪理论资料以及数据\\数据结果\\计算结果\\Adams结果\\fourbar_02\\fourbar_02.bin",
+    "sha256": "17DA94265E553224CE2F58787E07D7DE9AA01B102AAB5464F40A8D26615B590E",
+    "adm": "D:\\Workspace\\fourbar_model\\mechanism_fem\\data\\adams02\\fourbar_02_export.adm",
+    "samples": 361
+  }
+]

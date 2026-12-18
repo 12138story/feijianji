@@ -1,0 +1,11 @@
+node 10 1 0 0
+node 20 1 1 0
+node 30 2 1 0
+node 40 2 2 1
+frame2d 1 1 10 20 1000 2 0.1 0
+frame2d 2 2 30 40 1000 2 0.1 0
+support 1 1 10
+support 2 2 40
+pin 3 1 20 2 30
+fix 4 1 10 rz 0
+load 2 30 uy -5

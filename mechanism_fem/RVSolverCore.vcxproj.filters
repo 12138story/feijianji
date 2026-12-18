@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <ItemGroup>
+    <Filter Include="07 原求解器源码">
+      <UniqueIdentifier>{22F9CDD7-24E6-5943-AD48-698DA81D5493}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="07 原求解器源码\源文件">
+      <UniqueIdentifier>{DB970302-9315-5B9E-BE3E-858113908FE0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="07 原求解器源码\头文件">
+      <UniqueIdentifier>{6F7468EE-C11D-5971-9E84-4D51CBA06B47}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="legacy_solver_snapshot\CBoundaryCondition.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CDenseMatrix.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CElem.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CElemType.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CFEMPreprocessor.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CFEMSolver.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CInnerElemTypeList.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CMaterials.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CMeshElem.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CNode.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CRealConstant.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CSparseMatrix.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CSparseMatrixCSR.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CSparseMatrixDiscreteCSR.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CSparseMatrixMKL.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\CTanVector.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\NSTanBasicObjOpt.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\NSTanInnerElemList.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="legacy_solver_snapshot\NSTanIOStream.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </ClCompile>
+    <None Include="legacy_solver_snapshot\Source - 副本.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </None>
+    <None Include="legacy_solver_snapshot\Source.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </None>
+    <None Include="legacy_solver_snapshot\废码cpp.cpp">
+      <Filter>07 原求解器源码\源文件</Filter>
+    </None>
+    <ClInclude Include="legacy_solver_snapshot\CBoundaryCondition.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CDenseMatrix.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CElem.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CElemType.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CFEMPreprocessor.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CFEMSolver.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CInnerElemTypeList.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CMaterials.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CMeshElem.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CNode.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CommonDefine.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CRealConstant.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CSparseMatrix.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CSparseMatrixCSR.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CSparseMatrixDiscreteCSR.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CSparseMatrixMKL.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\CTanVector.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\NSTanBasicObjOpt.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\NSTanInnerElemList.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="legacy_solver_snapshot\NSTanIOStream.h">
+      <Filter>07 原求解器源码\头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

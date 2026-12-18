@@ -1,0 +1,83 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="Current">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{D1C5B341-5F4B-46E2-8B89-BC9437F74C66}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>MechanismAnalysis</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(MSBuildThisFileDirectory)build\Release\</OutDir>
+    <IntDir>$(MSBuildThisFileDirectory)build\obj\</IntDir>
+    <TargetName>mechanism_tests</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(MSBuildThisFileDirectory);$(MSBuildThisFileDirectory)legacy_solver_snapshot;C:\Program Files (x86)\Intel\oneAPI\mkl\latest\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <AdditionalLibraryDirectories>C:\Program Files (x86)\Intel\oneAPI\mkl\latest\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>mkl_rt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Model.cpp" />
+    <ClCompile Include="ModelIO.cpp" />
+    <ClCompile Include="Elements.cpp" />
+    <ClCompile Include="Constraints.cpp" />
+    <ClCompile Include="Assembly.cpp" />
+    <ClCompile Include="RigidBodyLoads.cpp" />
+    <ClCompile Include="LegacyBackend.cpp" />
+    <ClCompile Include="MatrixDiagnostics.cpp" />
+    <ClCompile Include="Reactions.cpp" />
+    <ClCompile Include="Analysis.cpp" />
+    <ClCompile Include="tests.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Analysis.h" />
+    <ClInclude Include="Assembly.h" />
+    <ClInclude Include="Constraints.h" />
+    <ClInclude Include="Elements.h" />
+    <ClInclude Include="LegacyBackend.h" />
+    <ClInclude Include="Model.h" />
+    <ClInclude Include="ModelIO.h" />
+    <ClInclude Include="Reactions.h" />
+    <ClInclude Include="RigidBodyLoads.h" />
+  </ItemGroup>
+  <ItemGroup>
+    </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="RVSolverCore.vcxproj">
+      <Project>{E2148E3C-12E8-4510-8877-7CF647485B50}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="RvFullSolverAdapter.cpp" />
+    <ClInclude Include="RvFullSolverAdapter.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="RvNativeBeam.cpp" />
+    <ClInclude Include="RvNativeBeam.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup><Filter Include="01 参数填写"><UniqueIdentifier>{4DC4E0CE-9218-4375-A6A3-0DB4BCA83B5E}</UniqueIdentifier></Filter><Filter Include="02 字段定义"><UniqueIdentifier>{CB155BD9-8189-4D10-9E5A-AB2BDE01EBB6}</UniqueIdentifier></Filter></ItemGroup>
+  <ItemGroup><ClCompile Include="ModelParameters.cpp"><Filter>01 参数填写</Filter></ClCompile><ClCompile Include="SimulationSettings.cpp"><Filter>01 参数填写</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClInclude Include="AdamsModel.h"><Filter>02 字段定义</Filter></ClInclude><None Include="README.md" /></ItemGroup>
+  <ItemGroup><Filter Include="03 可编辑工况" /></ItemGroup>
+  <ItemGroup>
+    <None Include="..\cases\fourbar.case"><Filter>03 可编辑工况</Filter></None>
+    <None Include="..\cases\fourbar_loaded.case"><Filter>03 可编辑工况</Filter></None>
+    <None Include="..\cases\sixbar.case"><Filter>03 可编辑工况</Filter></None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\cases\fourbar_01.case"><Filter>03 可编辑工况</Filter></None>
+    <None Include="..\cases\fourbar_02.case"><Filter>03 可编辑工况</Filter></None>
+  </ItemGroup>
+</Project>

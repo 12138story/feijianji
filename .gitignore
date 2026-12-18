@@ -1,0 +1,9 @@
+# Build and editor output
+**/build/
+**/.vs/
+**/__pycache__/
+*.pyc
+*.pyo
+# Local IDE preferences outside the preserved original solver
+*.vcxproj.user
+!mechanism_fem/legacy_solver_snapshot/*.vcxproj.user

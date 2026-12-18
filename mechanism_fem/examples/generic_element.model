@@ -1,0 +1,6 @@
+# 通用单元格式；适配器按名称读取其所需参数。
+node 1 1 0 0
+node 2 1 2 0
+element 1 1 frame2d 2 1 2 E=100 A=10 I=1 density=0
+support 1 1 1 ux uy rz
+load 1 2 uy -10
